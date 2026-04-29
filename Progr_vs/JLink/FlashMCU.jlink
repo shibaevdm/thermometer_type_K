@@ -1,0 +1,5 @@
+loadbin build\termo_v_01.bin, 0x00
+verifybin build\termo_v_01.bin, 0x00
+r
+g
+q
